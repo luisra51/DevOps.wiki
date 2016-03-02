@@ -42,6 +42,7 @@ En el Archivo **recipes/default.rb** es donde vamos a desarrollar el funcionamie
 * Listar las recetas existentes `knife cookbook list (options)`
 * Ver información de la receta `knife cookbook show COOKBOOK_NAME`
 * Probar una receta `knife cookbook test COOKBOOK_NAME`
+* Ver los roles `knife role list`
 
 
 ## Documentación 
